@@ -15,6 +15,7 @@ brew trust fortunto2/tap   # Homebrew 7+ asks before loading formulae from a thi
 |---------|-------------|---------|
 | [rust-synth](https://github.com/fortunto2/rust-synth) | Terminal modular ambient synth | `brew install rust-synth` |
 | [screenshield](https://github.com/fortunto2/screenshield) | DLP for video: blur secrets on screens and streams, watch code, catch QR phishing | `brew install screenshield` |
+| [solomail](https://github.com/fortunto2/solomail) | Local index of your Gmail boxes: offline search, inbox triage, DKIM/SPF/DMARC check of the domains you send from; CLI + MCP server | `brew install solomail` |
 
 ### Casks (prebuilt macOS apps)
 
