@@ -20,8 +20,8 @@ cask "superduper-dsp" do
   uninstall pkgutil: [
               "co.superduperai.pkg.agent",
               "co.superduperai.pkg.au",
-              "co.superduperai.pkg.clap",
-              "co.superduperai.pkg.vst3",
+              "co.superduperai.pkg.clap", "co.superduperai.pkg.piano",
+              "co.superduperai.pkg.vst3"
             ],
             delete:  "/Library/Application Support/SuperDuperDSP"
 
