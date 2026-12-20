@@ -21,6 +21,7 @@ brew trust fortunto2/tap   # Homebrew 7+ asks before loading formulae from a thi
 
 | package | description | install |
 |---------|-------------|---------|
+| [superduper-dsp](https://github.com/fortunto2/superduper-dsp) | 37 audio plugins (CLAP, VST3, AU): mixing, mastering, vocal, synths | `brew install --cask superduper-dsp` |
 | [life2film-studio](https://life2film.com/) | Video analyser and montage builder, runs entirely on your machine | `brew install --cask life2film-studio` |
 
 Signed with a Developer ID and notarised by Apple, so it opens without Gatekeeper warnings.
