@@ -1,6 +1,6 @@
 cask "life2film-studio" do
-  version "0.5.0"
-  sha256 "04329e5c9f194d1fd263e50d304105ec0322fcee928ebe3cf505447d0c8f8b2b"
+  version "0.5.1"
+  sha256 "784e5efd79515b82eaeb3b160ff62412c90d5e9bcfedcfbfe007207473ef7c7e"
 
   url "https://github.com/fortunto2/life2film-landing/releases/download/desktop-v#{version}/Life2FilmStudio.dmg"
   name "Life2Film Studio"
