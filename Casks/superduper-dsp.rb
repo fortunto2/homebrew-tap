@@ -1,6 +1,6 @@
 cask "superduper-dsp" do
-  version "0.21.1"
-  sha256 "fbc43b2146e9b8129c4098d40446a088f6680aee9afa46cd13448ea53e13872a"
+  version "0.21.3"
+  sha256 "4d714cda67c0b9fdab77a82ba483cb681faffcd467e5017075c315033ac7377f"
 
   url "https://github.com/fortunto2/superduper-dsp/releases/download/v#{version}/SuperDuperDSP-#{version}-macos-arm64.pkg"
   name "SuperDuper DSP"
@@ -15,7 +15,15 @@ cask "superduper-dsp" do
   depends_on arch: :arm64
   depends_on :macos
 
-  pkg "SuperDuperDSP-#{version}-macos-arm64.pkg"
+  # Homebrew shows no installer window, so there is no box to untick: send no install count.
+  pkg "SuperDuperDSP-#{version}-macos-arm64.pkg",
+      choices: [
+        {
+          "choiceIdentifier" => "stats",
+          "choiceAttribute"  => "selected",
+          "attributeSetting" => 0,
+        },
+      ]
 
   uninstall pkgutil: [
               "co.superduperai.pkg.agent",
