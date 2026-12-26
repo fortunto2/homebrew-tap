@@ -1,6 +1,6 @@
 cask "superduper-dsp" do
-  version "0.21.3"
-  sha256 "4d714cda67c0b9fdab77a82ba483cb681faffcd467e5017075c315033ac7377f"
+  version "0.22.0"
+  sha256 "ff53a3a44ea3862d2abf7160cd852f6919368e3f2fdb7cdc707f9e71b44d878e"
 
   url "https://github.com/fortunto2/superduper-dsp/releases/download/v#{version}/SuperDuperDSP-#{version}-macos-arm64.pkg"
   name "SuperDuper DSP"
