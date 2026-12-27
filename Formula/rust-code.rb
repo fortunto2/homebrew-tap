@@ -1,20 +1,20 @@
 class RustCode < Formula
   desc "AI-powered terminal coding agent written in Rust"
   homepage "https://github.com/fortunto2/rust-code"
-  version "0.6.6"
+  version "0.6.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fortunto2/rust-code/releases/download/v0.6.6/rust-code-macos-aarch64.tar.gz"
-      sha256 "cda56a12c80014a2901c650ae5bf6af507a6a364a855518e624611f6082c9dc4"
+      url "https://github.com/fortunto2/rust-code/releases/download/v0.6.7/rust-code-macos-aarch64.tar.gz"
+      sha256 "1363c5a06b2cfc625583696a7d3adc074c423a2548370679c4026bbd90fd8ba9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/fortunto2/rust-code/releases/download/v0.6.6/rust-code-linux-x86_64.tar.gz"
-      sha256 "3f991a415955b915577ad56b50f0373fd3847657a8043be17baa058bbbd76864"
+      url "https://github.com/fortunto2/rust-code/releases/download/v0.6.7/rust-code-linux-x86_64.tar.gz"
+      sha256 "acc3709d1f2b9ad0f719d38ec9da58d35017efe2f20a0c8c818c53cd9e95aa6f"
     end
   end
 
