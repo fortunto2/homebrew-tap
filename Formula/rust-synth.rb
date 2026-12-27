@@ -1,13 +1,13 @@
 class RustSynth < Formula
   desc "Terminal modular ambient synth — FunDSP + Ratatui, Euclidean drum machine, Game of Life coupling"
   homepage "https://github.com/fortunto2/rust-synth"
-  version "0.23.0"
+  version "0.23.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fortunto2/rust-synth/releases/download/v0.23.0/rust-synth-v0.23.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2cfde02321c93a616f9a0eb200574e550bf1d20201cfdde7bec52b127cb3429d"
+      url "https://github.com/fortunto2/rust-synth/releases/download/v0.23.1/rust-synth-v0.23.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0837bcfd02fe76b37326e6d81b39ef369609e6b78b1726ba4634947503114316"
     end
   end
 
