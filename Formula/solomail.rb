@@ -1,13 +1,13 @@
 class Solomail < Formula
   desc "Offline index of Gmail and IMAP mail: search, inbox triage, MCP server"
   homepage "https://github.com/fortunto2/solomail"
-  version "0.2.10"
+  version "0.2.12"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fortunto2/solomail/releases/download/v0.2.10/solomail-macos-arm64"
-      sha256 "fc12c837f9deaa5b8df9d8cddcfc26a8a27a955a2e6f7fee5db2b8791eee9791"
+      url "https://github.com/fortunto2/solomail/releases/download/v0.2.12/solomail-macos-arm64"
+      sha256 "d714c8670a4d6f906af62cfd29b69f1ed0c1f4d763e245b1bbc4acf6cc70b974"
     end
   end
 
